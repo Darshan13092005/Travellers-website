@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Travel Explorer</title>
+
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+    
+    <link rel="stylesheet" href="style.css">
+
+    
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+</head>
+
+<body>
+
+    
+    <div class="bg-slider"></div>
+
+    <h1>🌍 Travel Explorer</h1>
+
+    <div class="search-box">
+        <input type="text" id="locationInput" placeholder="Search any place...">
+        <button onclick="searchPlace()">Search</button>
+    </div>
+
+    <div class="container">
+        <div id="results"></div>
+        <div id="map"></div>
+    </div>
+
+    
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
